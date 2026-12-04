@@ -21,6 +21,9 @@ elif os.uname().machine == "aarch64":
     ARCH = "arm64"
 
 url = (
+    # Github acceleration
+    "https://gh-proxy.com/"
+    # original Github url
     "https://github.com/LuaLS/lua-language-server/releases/download/"
     f"{args.version}/lua-language-server-{args.version}-linux-{ARCH}.tar.gz"
 )

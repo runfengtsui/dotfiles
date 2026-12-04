@@ -21,6 +21,9 @@ elif os.uname().machine == "aarch64":
     ARCH = "arm64"
 
 url = (
+    # Github acceleration
+    "https://gh-proxy.com/"
+    # original Github url
     "https://github.com/cli/cli/releases/download/"
     f"v{args.version}/gh_{args.version}_linux_{ARCH}.tar.gz"
 )

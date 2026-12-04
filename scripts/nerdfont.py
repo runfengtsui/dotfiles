@@ -14,6 +14,9 @@ parser.add_argument(
 args = parser.parse_args()
 
 url = (
+    # Github acceleration
+    "https://gh-proxy.com/"
+    # original Github url
     "https://github.com/ryanoasis/nerd-fonts/"
     f"releases/download/v{args.version}/FiraCode.zip"
 )

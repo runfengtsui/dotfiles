@@ -23,6 +23,9 @@ elif os.uname().machine == "aarch64":
     ARCH = "arm64"
 
 url = (
+    # Github acceleration
+    "https://gh-proxy.com/"
+    # original Github url
     "https://github.com/neovim/neovim/releases/download/"
     f"{args.version}/nvim-linux-{ARCH}.tar.gz"
 )

@@ -1,16 +1,13 @@
 // Place your key bindings in this file to override the defaults
 [
     {
-        "key": "alt+m",
-        "command": "workbench.action.toggleSidebarVisibility"
-    },
-    {
-        "key": "ctrl+b",
-        "command": "-workbench.action.toggleSidebarVisibility"
-    },
-    {
         "key": "alt+k",
         "command": "workbench.action.focusActiveEditorGroup",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "alt+m",
+        "command": "workbench.action.toggleMaximizedPanel",
         "when": "terminalFocus"
     },
 ]
